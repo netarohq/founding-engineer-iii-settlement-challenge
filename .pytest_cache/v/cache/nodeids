@@ -1,0 +1,3 @@
+[
+  "tests/test_routing.py::test_rate_snapshot_returns_expected_immutable_quote"
+]
