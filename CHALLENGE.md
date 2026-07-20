@@ -18,6 +18,8 @@ This repository contains an intentionally flawed settlement service. Repair and 
 - Stop at 55 minutes.
 - Your final action must be a Git commit. Show the hash before stopping the recording.
 - Upload time is excluded, but no work may change after the recorded commit.
+- Keep your implementation private. Do not open a public pull request, issue, or
+  discussion containing your solution.
 
 ## Business operation
 

@@ -51,4 +51,9 @@ Complete [SUBMISSION.md](SUBMISSION.md), commit all work, show the commit hash i
 - recording URL;
 - completed `SUBMISSION.md`.
 
+Keep your solution private. Do not publish a fork, open a pull request against this
+repository, or post implementation details in a public issue. Submit a private
+repository that grants the interview team access, or send an archive through the
+channel Netaro provides.
+
 If you run out of time, stop. Clearly describe what remains unsafe.
